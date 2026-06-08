@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>i ❤️ dark mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span class="logo-icon">◑</span>
+      <span class="logo-text">i ❤️ dark mood</span>
+    </div>
+    <a class="gh-link" href="https://github.com" target="_blank" rel="noopener">
+      GitHub <span class="ext-arrow">↗</span>
+    </a>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <h1>PDF <span class="accent">Dark Mode</span><br/>Converter</h1>
+      <p class="subtitle">Text stays searchable. Images stay natural. Files stay private.</p>
+    </div>
+
+    <div class="card">
+
+      <!-- Drop zone -->
+      <div id="drop-zone" class="drop-zone" role="button" tabindex="0" aria-label="Upload PDF">
+        <input type="file" id="file-input" accept=".pdf" hidden />
+        <div class="drop-idle" id="drop-idle">
+          <div class="drop-icon">⬆</div>
+          <div class="drop-label">Drop your PDF here</div>
+          <div class="drop-hint">or click to browse</div>
+        </div>
+        <div class="drop-ready" id="drop-ready" hidden>
+          <div class="drop-icon file-icon">⬛</div>
+          <div class="drop-filename" id="drop-filename"></div>
+          <div class="drop-hint">Click to change file</div>
+        </div>
+      </div>
+
+      <!-- Theme + Convert row -->
+      <div class="controls-row">
+        <div class="theme-wrap">
+          <label class="control-label" for="theme-select">Theme</label>
+          <div class="select-wrap">
+            <select id="theme-select"></select>
+            <span class="select-arrow">▾</span>
+          </div>
+        </div>
+
+        <button id="convert-btn" class="convert-btn" disabled>
+          <span id="btn-label">Convert</span>
+        </button>
+      </div>
+
+      <!-- Progress -->
+      <div id="progress-wrap" class="progress-wrap" hidden>
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-bar" style="width:0%"></div>
+        </div>
+        <div class="progress-meta">
+          <span id="progress-text" class="progress-text">Starting…</span>
+          <span id="progress-pct" class="progress-pct">0%</span>
+        </div>
+      </div>
+
+      <!-- Error -->
+      <div id="error-msg" class="error-msg" hidden></div>
+
+      <!-- Done state -->
+      <button id="reset-btn" class="reset-btn" hidden>
+        ＋ Convert another PDF
+      </button>
+
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="feat-icon">✦</span>
+        <span class="feat-label">Text stays searchable</span>
+        <span class="feat-desc">Works at the PDF content level, not pixels</span>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">✦</span>
+        <span class="feat-label">Images untouched</span>
+        <span class="feat-desc">Photos and diagrams render naturally</span>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">✦</span>
+        <span class="feat-label">100% local</span>
+        <span class="feat-desc">Your files never leave your machine</span>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">✦</span>
+        <span class="feat-label">5 themes</span>
+        <span class="feat-desc">Midnight, Warm, Sepia, Terminal, Slate</span>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <span>Built with ❤️ by <a href="https://x.com/vikrez_dev" target="_blank" rel="noopener noreferrer" style="text-decoration: none;color: #a1a1aa;  transition: 0.2s ease-in-out;">vikrez_dev</a></span>
+    <span class="footer-sep">·</span>
+    <span>MIT License</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
